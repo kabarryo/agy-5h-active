@@ -1,0 +1,18 @@
+{
+  "name": "5h-active",
+  "displayName": "5h 配额激活",
+  "version": "0.1.0",
+  "description": "自动监控 Antigravity 5 小时配额窗口，当配额为 100% 且当前没有活跃会话时，使用最便宜的 Gemini 4 Hydrogen (Low) 模型发送极短请求以提前激活 5h 重置计时。",
+  "author": {
+    "name": "kabarryo",
+    "url": "https://github.com/kabarryo"
+  },
+  "homepage": "https://github.com/kabarryo/agy-5h-active",
+  "repository": "https://github.com/kabarryo/agy-5h-active",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "打开 5h 配额激活面板查看当前配额倒计时与门禁状态",
+    "查看当前 Gemini 和 Claude 5h 配额状态与最近激活记录",
+    "暂停 5h 自动激活或将活跃时段调整为 07:00 到 23:00"
+  ]
+}

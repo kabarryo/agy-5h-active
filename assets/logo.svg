@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" fill="none">
+  <defs>
+    <linearGradient id="ringGrad" x1="16" y1="16" x2="112" y2="112" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2563EB"/>
+      <stop offset="100%" stop-color="#06B6D4"/>
+    </linearGradient>
+    <linearGradient id="boltGrad" x1="48" y1="30" x2="82" y2="98" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F59E0B"/>
+      <stop offset="100%" stop-color="#EA580C"/>
+    </linearGradient>
+  </defs>
+  <!-- Background badge with ~10% outer margin -->
+  <rect x="12" y="12" width="104" height="104" rx="26" fill="#0F172A"/>
+  <!-- 5h progress arc -->
+  <circle cx="64" cy="64" r="38" stroke="#1E293B" stroke-width="8"/>
+  <path d="M 64 26 A 38 38 0 1 1 28.5 77.5" stroke="url(#ringGrad)" stroke-width="8" stroke-linecap="round"/>
+  <!-- Activation lightning bolt -->
+  <path d="M68 34 L46 67 H62 L58 94 L82 60 H66 L68 34 Z" fill="url(#boltGrad)"/>
+</svg>

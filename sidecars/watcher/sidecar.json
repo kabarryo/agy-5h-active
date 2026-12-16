@@ -1,0 +1,7 @@
+{
+  "command": "bash",
+  "args": ["../../bin/start-sidecar.sh"],
+  "restart_policy": "always",
+  "display_name": "5h 配额后台监控",
+  "description": "后台定时监控 Antigravity 5 小时配额窗口，当配额为 100% 且无活跃会话时使用 Gemini 4 Hydrogen (Low) 自动发送极短请求以激活 5h 重置计时。"
+}
